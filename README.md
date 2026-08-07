@@ -1,5 +1,6 @@
 <div align="center">
 
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=35&duration=3000&pause=1000&color=7C5CFC&center=true&vCenter=true&width=350&height=50&lines=Shivang" alt="Shivang" />
 
 <br>
@@ -21,12 +22,3 @@
 ### 🔨 Current Work:
 * **[Project Bridge](https://github.com/shiv-labs/project-bridge):** A Chrome extension linking local codebases directly to web-based AI chats (Claude, ChatGPT) with zero server setup or API costs.
 * **CS Fundamentals:** Exploring software design, database optimizations, and automation tools.
-
-
-<br><br>
-
-### 🔨 Current Work:
-* **[Project Bridge](https://github.com/shiv-labs/project-bridge):** A Chrome extension linking local codebases directly to web-based AI chats (Claude, ChatGPT) with zero server setup or API costs.
-* **CS Fundamentals:** Exploring software design, database optimizations, and automation tools.
-
-
