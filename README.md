@@ -2,7 +2,7 @@
 
 <table border="0" width="100%" cellpadding="0" cellspacing="0">
   <tr>
-   
+    <!-- Left Column: About & Contact -->
     <td width="65%" valign="top">
       <p>I am a Computer Science student dedicated to building tools that bridge gaps, simplify workflows, and make complex developer tasks easy.</p>
       <p>I focus on backend robustness, local-first architectures, and automation pipelines.</p>
@@ -48,5 +48,6 @@
 > * Handled Razorpay API transaction cycles and server-side Cron scheduling for automatic payouts.
 > * Implemented HTTP-only cookie JWT security and sensitive data sanitization middleware.
 > * *Stack:* MongoDB, Express, React, Node.js
+
 
 
